@@ -66,8 +66,8 @@ importers:
         specifier: ^2.3.1
         version: 2.5.1
       colord:
-        specifier: ^2.9.2
-        version: 2.9.3
+        specifier: ^2.9.4
+        version: 2.9.4
       cors:
         specifier: ^2.8.5
         version: 2.8.5
@@ -3308,8 +3308,8 @@ packages:
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
 
-  colord@2.9.3:
-    resolution: {integrity: sha512-jeC1axXpnb0/2nn/Y1LPuLdgXBLH7aDcHu4KEKfqw3CUhX7ZpfBSlPKyqXE6btIgEzfWtrX3/tyBCaCvXvMkOw==}
+  colord@2.9.4:
+    resolution: {integrity: sha512-z0nTt5300AIviCn9FTEL4G2DzPkfEDfghx6Do0ZfM3u0rOINBtfw2H8lD4VXyZF/o8HTzzyiCztaG2X/+IMeZA==}
 
   colorette@1.4.0:
     resolution: {integrity: sha512-Y2oEozpomLn7Q3HFP7dpww7AtMJplbM9lGZP6RDfHqmbeRjiwRg4n6VM6j4KLmRke85uWEI7JqF17f3pqdRA0g==}
@@ -10418,7 +10418,7 @@ snapshots:
 
   color-name@1.1.4: {}
 
-  colord@2.9.3: {}
+  colord@2.9.4: {}
 
   colorette@1.4.0: {}
 
@@ -12974,7 +12974,7 @@ snapshots:
     dependencies:
       browserslist: 4.25.2
       caniuse-api: 3.0.0
-      colord: 2.9.3
+      colord: 2.9.4
       postcss: 8.5.6
       postcss-value-parser: 4.2.0
 
@@ -13124,7 +13124,7 @@ snapshots:
 
   postcss-minify-gradients@5.1.1(postcss@8.5.6):
     dependencies:
-      colord: 2.9.3
+      colord: 2.9.4
       cssnano-utils: 3.1.0(postcss@8.5.6)
       postcss: 8.5.6
       postcss-value-parser: 4.2.0
@@ -14249,7 +14249,7 @@ snapshots:
       '@csstools/media-query-list-parser': 2.1.13(@csstools/css-parser-algorithms@2.7.1(@csstools/css-tokenizer@2.4.1))(@csstools/css-tokenizer@2.4.1)
       '@csstools/selector-specificity': 3.1.1(postcss-selector-parser@6.1.2)
       balanced-match: 2.0.0
-      colord: 2.9.3
+      colord: 2.9.4
       cosmiconfig: 8.3.6(typescript@5.9.3)
       css-functions-list: 3.2.3
       css-tree: 2.3.1
